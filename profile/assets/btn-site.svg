@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 46" width="212" height="46" role="img" aria-label="Abrir nexmintlab.com">
+<title>Abrir nexmintlab.com</title>
+<rect x=".5" y=".5" width="211" height="45" rx="22.5" fill="#0B100E" stroke="#03B5AC" stroke-opacity=".34"/>
+<text x="22" y="23.0" dominant-baseline="central" fill="#FEFEFE"
+      font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="500" letter-spacing="1.6">NEXMINTLAB.COM</text>
+<circle cx="191" cy="23.0" r="13" fill="#03B5AC" fill-opacity=".12"/>
+<g transform="translate(184,16.0)" fill="none" stroke="#03B5AC" stroke-width="1.75"
+   stroke-linecap="round" stroke-linejoin="round">
+  <line x1="4.1" y1="9.9" x2="9.9" y2="4.1"/><polyline points="4.7,4.1 9.9,4.1 9.9,9.3"/>
+</g>
+</svg>
